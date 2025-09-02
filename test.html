@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html>
+    <head>        
+        <style>
+            *{
+                margin: 0;
+                padding: 0;
+            }
+            @media (max-width: 600px) {
+    .container {
+        margin: 50px auto;
+        width: 95%;
+        box-shadow: 5px 5px;
+    }
+    .photo img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+            body{
+                background-color: yellow;
+            }
+            .container{
+                display: grid;
+                justify-content: center;
+                align-items: center;
+                place-content: center;
+                margin:100px auto ;
+                width: 370px;
+                height: 500px;
+                background-color: whitesmoke;
+                border: 2px solid;
+                border-radius: 20px;
+                box-shadow: 10px 10px;
+                
+                
+            }
+            .photo img{
+                height: 170px;
+                width: 330px;
+                border-radius: 20px;   
+            }
+            .profil img{
+                height: 50px;
+                border-radius: 100%;
+            }
+            .profil{
+                display: flex;
+                flex-direction: wrap;
+                margin-top:50px;
+            }
+            .photo{
+                display: grid;
+                place-content: center;
+                align-content: start;
+                margin-top: 10px;
+            }
+            .header{
+               margin-top: 20px; 
+               margin-bottom: 10px;
+            }
+            p{
+                margin-bottom: 20px;
+            }
+            h1{
+                margin-bottom: 20px;
+            }
+            .info{
+                margin-bottom: 80px;
+            }
+            h4{
+                border: 10px solid yellow;
+                background-color: yellow;
+                border-radius: 10px;
+                width: 55px;
+                box-shadow: 10px;
+            }
+            h5{
+                justify-content: center;
+                align-items: center;
+                place-content: center;
+            }
+        </style>
+    </head>
+    <body>
+      <section class="container">
+        <div class="card">
+         <div class="photo">
+           <img src="https://camo.githubusercontent.com/21bb8ae3629c4852404841252c65baa38426e4c0d01a68a0f7e6fd121d4649dc/68747470733a2f2f7777772e69696d2e66722f65636f6c652d7765622f77702d636f6e74656e742f75706c6f6164732f323031372f30312f48544d4c352e6a7067" alt="styleshild">
+         </div>
+
+         <div class="text">
+            <p class="header"><h4>learning</h4></p>
+            <p>Published 11 Aus 2025</p>
+            <h1>HTML & CSS Foundations</h1>
+            <p class="info">My first project was HTML AND CSS</p>
+         </div>
+
+         <div class="profil">
+            <img src="./__pycache__/photo/WhatsApp Image 2025-08-11 at 13.03.05_348ebb22.jpg">  
+            <h5>Ayxan Samedov</h5>
+         </div>
+        </div>
+       </section>
+
+       <script>
+         alert("Welcome!")
+       </script>
+    </body>
+</html>
